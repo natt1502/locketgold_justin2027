@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>DNSSettings</key>
+            <dict>
+                <key>DNSProtocol</key>
+                <string>HTTPS</string>
+                <key>ServerURL</key>
+                <string>https://api.p12.vn/dns-query</string>
+            </dict>
+            <key>PayloadDescription</key>
+            <string>DNS chặn thu hồi Locket Gold - Bản của Cao Phúc (Justin)</string>
+            <key>PayloadDisplayName</key>
+            <string>Locket Gold DNS • Justin</string>
+            <key>PayloadIdentifier</key>
+            <string>com.caophuc.locketgold.dns</string>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+            <key>PayloadUUID</key>
+            <string>8A7B6C5D-1234-4E5F-9A0B-112233445566</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+        </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>Cấu hình DNS giữ Locket Gold vĩnh viễn bởi Cao Phúc (@iamcphuc_ / Justin)</string>
+    <key>PayloadDisplayName</key>
+    <string>Locket Gold DNS Justin</string>
+    <key>PayloadIdentifier</key>
+    <string>com.caophuc.locketgold.profile</string>
+    <key>PayloadOrganization</key>
+    <string>Cao Phúc (Justin)</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>9B8C7D6E-2345-4F6A-8B1C-223344556677</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
