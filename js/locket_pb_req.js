@@ -1,6 +1,6 @@
 // ========= Locket Photobooth 4-Shot Engine & AI Filter Modifier ========= //
-// Phân Phối: Hakaiz
-// Tác giả: dinhtuan07
+// Phân Phối: Justin Do
+// Tác giả: iamcphuc_
 // Tính năng:
 // 1. Luồng 4 ảnh Photobooth liên hoàn:
 //    - Chụp ảnh 1 -> Hiển thị "ĐÃ NHẬN ẢNH! Hãy ấn dấu X để chụp ảnh tiếp theo" (pb_step1.jpg)
